@@ -1,0 +1,6 @@
+Construct,Cond_A_Mdn,Cond_A_IQR,Cond_B_Mdn,Cond_B_IQR,SW_W,SW_p,Normal,Test,Statistic,Z,p_value,Effect_size_label,Effect_size,Significant,Stars
+Cognitive Load,4.0,3.33–5.00,4.0,3.33–5.00,0.9316,0.2073,True,Paired t-test,0.29,,0.775,Cohen's d,0.068,False,ns
+Perceived Understanding,3.25,2.50–4.06,4.25,3.56–4.50,0.9355,0.2421,True,Paired t-test,3.853,,0.0013,Cohen's d,0.908,True,**
+Sustainability Awareness,3.88,3.00–4.19,4.25,4.00–4.50,0.926,0.1651,True,Paired t-test,2.922,,0.0095,Cohen's d,0.689,True,**
+Individual Sustainability,4.0,3.00–4.38,4.0,3.25–4.50,0.8403,0.006,False,Wilcoxon signed-rank,5.0,-1.838,0.066,Rosenthal's r,0.433,False,ns
+Technical Sustainability,3.75,3.12–4.00,4.25,4.00–4.88,0.895,0.047,False,Wilcoxon signed-rank,5.0,-2.508,0.0121,Rosenthal's r,0.591,True,*
